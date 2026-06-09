@@ -1,0 +1,59 @@
+---
+const timeline = [
+  {
+    period: '2023 - Presente',
+    role: 'Full Stack Developer',
+    company: 'Kuepa Edutech',
+    description: 'Desarrollo de APIs escalables con Node.js e interfaces reactivas en React. Automatización de flujos internos mediante integración de software de terceros y gestión avanzada de bases de datos NoSQL/SQL.',
+    active: true,
+  },
+  {
+    period: '2021 - 2023',
+    role: 'Backend Developer',
+    company: '3DVES',
+    description: 'Construcción de servicios RESTful robustos e implementación de lógica de negocio del lado del servidor utilizando Node.js, MongoDB y PostgreSQL. Participación activa en la toma de decisiones para la arquitectura de nuevas funcionalidades.',
+    active: false,
+  },
+  {
+    period: '2021 - 2021',
+    role: 'Frontend Developer',
+    company: 'Devitech',
+    description: 'Desarrollo y refactorización de componentes modulares en React utilizando JavaScript, TypeScript y librerías de UI (Bootstrap/Material-UI). Conexión eficiente de interfaces con servicios web mediante solicitudes HTTP y Socket.io.',
+    active: false,
+  },
+];
+---
+
+<section class="py-section-gap px-gutter max-w-container-max mx-auto" id="trayectoria">
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-24">
+    <div>
+      <span class="font-label-mono text-label-mono text-tertiary uppercase tracking-widest mb-4 block">
+        Historia
+      </span>
+      <h2 class="font-headline-md text-headline-md text-primary mb-8">Trayectoria y Filosofía</h2>
+      <p class="font-body-lg text-body-lg text-text-muted mb-6">
+        Mi enfoque combina la rigurosidad de la ingeniería de software con una sensibilidad por el diseño funcional. Creo que el código no solo debe funcionar, sino que debe ser una base sólida para el crecimiento del negocio.
+      </p>
+      <p class="font-body-lg text-body-lg text-text-muted">
+        A lo largo de mi carrera, he colaborado con equipos técnicos en la creación de APIs escalables y sistemas frontend complejos, siempre priorizando la seguridad y la experiencia del desarrollador.
+      </p>
+      <div class="mt-6 font-body-lg text-body-lg text-text-muted">
+        Creo en la integración de IA no como un adorno, sino como una herramienta fundamental para potenciar la productividad y la experiencia del usuario. Mi trabajo en integraciones empresariales garantiza que los datos fluyan sin fricciones entre plataformas complejas.
+      </div>
+    </div>
+
+    <div class="space-y-12">
+      {timeline.map((item) => (
+        <div class="relative pl-8 border-l border-surface-border">
+          <div class:list={[
+            'absolute w-3 h-3 -left-[6.5px] top-1',
+            item.active ? 'bg-primary' : 'bg-surface-border',
+          ]}></div>
+          <span class="font-label-mono text-caption text-text-muted">{item.period}</span>
+          <h4 class="font-body-md font-bold text-primary mt-1">{item.role} - {item.company}</h4>
+          <p class="font-body-md text-text-muted">{item.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
