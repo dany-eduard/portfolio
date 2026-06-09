@@ -1,0 +1,48 @@
+---
+const calendlyUrl = import.meta.env.CALENDLY_URL || 'https://calendly.com/danielalmagro';
+---
+
+<section class="relative min-h-[921px] flex flex-col justify-center px-gutter max-w-container-max mx-auto overflow-hidden">
+  <div class="absolute inset-0 grid-pattern pointer-events-none"></div>
+  <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-stack-lg items-center">
+    <div class="lg:col-span-8 space-y-stack-md">
+      <span class="font-label-mono text-label-mono text-tertiary uppercase tracking-widest block">
+        Full Stack Engineering
+      </span>
+      <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg leading-tight text-primary max-w-4xl">
+        Full Stack Developer especializado en aplicaciones web escalables.
+      </h1>
+      <p class="font-body-lg text-body-lg text-text-muted max-w-2xl">
+        Ayudo a empresas y emprendedores a transformar ideas en productos digitales rápidos, escalables y listos para producción mediante APIs modernas e Inteligencia Artificial.
+      </p>
+      <div class="flex flex-wrap gap-4 pt-4">
+        <a href="#proyectos" class="bg-primary text-on-primary px-stack-lg py-4 font-body-md transition-transform active:scale-95 inline-block">
+          Ver proyectos
+        </a>
+        <a href={calendlyUrl} target="_blank" rel="noopener noreferrer" class="border border-surface-border hover:border-primary px-stack-lg py-4 font-body-md transition-all active:scale-95 inline-block">
+          Agendar una llamada
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Metrics -->
+  <div class="relative z-10 mt-16 grid grid-cols-2 md:grid-cols-4 gap-stack-md pt-12 border-t border-surface-border">
+    <div class="space-y-1">
+      <div class="font-headline-md text-headline-md text-primary">+5</div>
+      <div class="font-caption text-caption text-text-muted uppercase">Años de experiencia</div>
+    </div>
+    <div class="space-y-1">
+      <div class="font-headline-md text-headline-md text-primary">+10</div>
+      <div class="font-caption text-caption text-text-muted uppercase">Proyectos finales</div>
+    </div>
+    <div class="space-y-1">
+      <div class="font-headline-md text-headline-md text-primary">10k+</div>
+      <div class="font-caption text-caption text-text-muted uppercase">Usuarios activos</div>
+    </div>
+    <div class="space-y-1">
+      <div class="font-headline-md text-headline-md text-primary">99%</div>
+      <div class="font-caption text-caption text-text-muted uppercase">Uptime garantizado</div>
+    </div>
+  </div>
+</section>
