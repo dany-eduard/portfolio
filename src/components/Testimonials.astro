@@ -1,0 +1,39 @@
+---
+const testimonials = [
+  {
+    quote: 'Daniel superó nuestras expectativas en términos de calidad de código y tiempos de entrega. Un arquitecto excepcional.',
+    name: 'Carlos Mendez',
+    role: 'CTO @ Fintech Solutions',
+  },
+  {
+    quote: 'La capacidad de Daniel para traducir problemas de negocio complejos en soluciones técnicas simples es lo que lo diferencia.',
+    name: 'Elena Rodriguez',
+    role: 'Product Owner @ TechScale',
+  },
+  {
+    quote: 'Profesionalismo impecable y un dominio técnico profundo. Un colaborador clave en nuestro proceso de modernización.',
+    name: 'Mark Jansen',
+    role: 'Engineering Manager',
+  },
+];
+---
+
+<section class="py-section-gap bg-surface-container">
+  <div class="px-gutter max-w-container-max mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg">
+      {testimonials.map((testimonial) => (
+        <div class="space-y-6">
+          <span class="material-symbols-outlined text-primary text-4xl">format_quote</span>
+          <p class="font-body-lg text-primary italic">"{testimonial.quote}"</p>
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 bg-surface-border rounded-full"></div>
+            <div>
+              <div class="font-body-md font-bold text-primary">{testimonial.name}</div>
+              <div class="font-caption text-text-muted">{testimonial.role}</div>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
