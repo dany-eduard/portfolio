@@ -1,0 +1,46 @@
+---
+const services = [
+  {
+    icon: 'database',
+    title: 'Backend Arch',
+    description: 'APIs robustas con NestJS y Node.js diseñadas para soportar cargas elevadas y asegurar integridad de datos.',
+  },
+  {
+    icon: 'layers',
+    title: 'Full Stack',
+    description: 'Desarrollo integral desde la interfaz de usuario hasta la infraestructura en la nube.',
+  },
+  {
+    icon: 'psychology',
+    title: 'AI Integration',
+    description: 'Implementación de modelos de lenguaje y visión computacional en flujos de trabajo.',
+  },
+  {
+    icon: 'forum',
+    title: 'Consultoría',
+    description: 'Asesoría estratégica en arquitectura de software y escalabilidad técnica.',
+  },
+];
+---
+
+<section class="py-section-gap bg-surface-container" id="servicios">
+  <div class="px-gutter max-w-container-max mx-auto">
+    <div class="text-center mb-16">
+      <h2 class="font-headline-md text-headline-md text-primary">Soluciones de Ingeniería</h2>
+      <p class="font-body-md text-text-muted max-w-xl mx-auto mt-4">
+        Especializado en el desarrollo de productos digitales de punta a punta.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-stack-md">
+      {services.map((service) => (
+        <div class="p-8 bg-surface border border-surface-border hover:border-primary transition-all group">
+          <span class="material-symbols-outlined text-4xl text-primary mb-6 group-hover:scale-110 transition-transform">
+            {service.icon}
+          </span>
+          <h3 class="font-body-lg font-bold text-primary mb-4">{service.title}</h3>
+          <p class="font-body-md text-text-muted">{service.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
