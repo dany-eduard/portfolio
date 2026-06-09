@@ -1,0 +1,18 @@
+---
+const techs = ['Node.js', 'NestJS', 'React', 'PostgreSQL', 'Docker', 'AWS', 'TypeScript', 'Tailwind'];
+---
+
+<section class="bg-surface-container py-12 overflow-hidden border-y border-surface-border">
+  <div class="flex items-center animate-infinite-scroll w-max">
+    <div class="flex gap-16 items-center px-10">
+      {techs.map((tech) => (
+        <span class="font-label-mono text-primary text-xl opacity-40">{tech}</span>
+      ))}
+    </div>
+    <div aria-hidden="true" class="flex gap-16 items-center px-10">
+      {techs.map((tech) => (
+        <span class="font-label-mono text-primary text-xl opacity-40">{tech}</span>
+      ))}
+    </div>
+  </div>
+</section>
