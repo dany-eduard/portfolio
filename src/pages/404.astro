@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="404 - Página no encontrada | Daniel Eduardo Almagro"
+  description="La página que buscas no existe."
+>
+  <section class="min-h-[60vh] flex flex-col items-center justify-center px-gutter max-w-container-max mx-auto text-center">
+    <span class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">404</span>
+    <p class="font-body-lg text-body-lg text-text-muted mb-8">La página que buscas no existe o ha sido movida.</p>
+    <a href="/" class="bg-primary text-on-primary px-stack-lg py-4 font-body-md transition-transform active:scale-95 inline-block">
+      Volver al inicio
+    </a>
+  </section>
+</BaseLayout>
