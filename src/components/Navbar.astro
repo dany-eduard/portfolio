@@ -9,17 +9,17 @@ const cvUrl = import.meta.env.CV_DOWNLOAD_URL || '/cv-daniel-almagro.pdf';
       <span class="hidden md:inline">Daniel Eduardo Almagro</span>
     </a>
     <div class="hidden md:flex gap-stack-md">
-      <a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#proyectos">Projects</a>
-      <a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#trayectoria">About</a>
-      <a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#servicios">Services</a>
-      <a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#contacto">Contact</a>
+      <!-- <a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#projects">Proyectos</a> TODO: proyectos --> 
+      <a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#about">Acerca</a>
+      <a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#services">Servicios</a>
+      <a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#contact">Contacto</a>
     </div>
     <a
       href={cvUrl}
       download
-      class="bg-primary text-on-primary font-body-md px-6 py-2 transition-transform active:scale-95"
+      class="hidden bg-primary text-on-primary font-body-md px-6 py-2 transition-transform active:scale-95"
     >
-      Download CV
+      TODO Download CV
     </a>
   </nav>
 </header>
