@@ -5,7 +5,8 @@ const cvUrl = import.meta.env.CV_DOWNLOAD_URL || '/cv-daniel-almagro.pdf';
 <header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-surface-border">
   <nav class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
     <a href="/" class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">
-      Daniel Eduardo Almagro
+      <span class="md:hidden">DEA</span>
+      <span class="hidden md:inline">Daniel Eduardo Almagro</span>
     </a>
     <div class="hidden md:flex gap-stack-md">
       <a class="font-body-md text-body-md text-text-muted hover:text-primary transition-colors" href="#proyectos">Projects</a>
