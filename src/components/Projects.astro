@@ -1,0 +1,97 @@
+---
+const projects = [
+  {
+    title: 'AI Fit Counter',
+    description: 'Analizador de postura en tiempo real utilizando visión computacional para optimizar rutinas de ejercicio.',
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCZqqFq2YQbrHyVFXb3oEQ1CxznGL7cw2eZTrvOdPMyGSguR5jp9gTJ6z3cR0cPsgaYYfpLGb82BYpqdWmelqeFTYxRjI4XSmekieSz-GdEcJG-kV41sNAXj2xcry1ML4JlbRv5BAixVo89Mki0r1JlWtw_ZSKvbyo8NU4fiNt3o5Zj8hWvptqC52sBDl_j9A8fAir2KixiRcmM7C7YMMFe0ebSlGkJigB7Odd3jokMaF6KW6UEcGHz4wuYA1h19VC--fdFcN962vMS',
+    alt: 'AI Fit Counter - Analizador de postura con visión computacional',
+    tags: ['Python', 'OpenCV'],
+    demoUrl: import.meta.env.PROJECT_AI_FIT_COUNTER_DEMO || '#',
+    githubUrl: import.meta.env.PROJECT_AI_FIT_COUNTER_GITHUB || '#',
+    demoLabel: 'Demo',
+  },
+  {
+    title: 'Get Menus API',
+    description: 'Infraestructura escalable para gestión de menús dinámicos con soporte para múltiples locales y sincronización global.',
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuC92bAL0IdksKHnWmUiq9y2wnXNfPpq00FKLOBMcmLw6XLv11k0145XcQyA-CpBFWOXt8ngmyby6arfacUnGVNG3gfrnxA7tWvfeur--yRHnOF11j1YeAi7cQiHue9uZXAH3ezzmvIqf-K1BXqqkDpEcp7C7AqVh5xGT_6L-f5zDxedX1H0tKeuIRyECwMkIZXrZk43iVweFwGGJLTlZvxM0BsNigTJaMMobrlbl4ltYtroZo1FZk_YMRV_LwAVN6xJAG-pemaBLsPu',
+    alt: 'Get Menus API - Infraestructura backend escalable',
+    tags: ['NestJS', 'PostgreSQL'],
+    demoUrl: import.meta.env.PROJECT_GET_MENUS_DOCS || '#',
+    githubUrl: import.meta.env.PROJECT_GET_MENUS_GITHUB || '#',
+    demoLabel: 'Docs',
+  },
+];
+---
+
+<section class="py-section-gap px-gutter max-w-container-max mx-auto" id="proyectos">
+  <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-stack-md">
+    <div class="max-w-xl">
+      <span class="font-label-mono text-label-mono text-tertiary uppercase tracking-widest block mb-2">
+        Portfolio
+      </span>
+      <h2 class="font-headline-md text-headline-md text-primary">Proyectos Destacados</h2>
+    </div>
+    <div class="font-body-md text-text-muted">Curación selectiva de ingeniería aplicada</div>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg">
+    {projects.map((project) => (
+      <div class="group">
+        <div class="aspect-video overflow-hidden border border-surface-border bg-surface-variant relative project-card">
+          <img
+            alt={project.alt}
+            class="w-full h-full object-cover grayscale transition-all duration-700"
+            src={project.image}
+            loading="lazy"
+          />
+          <div class="absolute top-4 right-4 flex gap-2">
+            {project.tags.map((tag) => (
+              <span class="bg-surface/90 backdrop-blur-sm px-3 py-1 font-label-mono text-caption text-primary border border-surface-border">
+                {tag}
+              </span>
+            ))}
+          </div>
+        </div>
+        <div class="mt-6 space-y-3">
+          <h3 class="font-headline-md text-headline-md text-primary">{project.title}</h3>
+          <p class="font-body-md text-text-muted">{project.description}</p>
+          <div class="flex gap-6 pt-2">
+            <a
+              class="flex items-center gap-2 font-label-mono text-label-mono text-primary hover:underline"
+              href={project.demoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="material-symbols-outlined text-sm">link</span>
+              {project.demoLabel}
+            </a>
+            <a
+              class="flex items-center gap-2 font-label-mono text-label-mono text-primary hover:underline"
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="material-symbols-outlined text-sm">code</span>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <!-- CLI Tool -->
+  <div class="mt-stack-lg border border-surface-border p-8 flex flex-col md:flex-row justify-between items-center group hover:bg-surface-container transition-colors">
+    <div class="flex items-center gap-8">
+      <span class="material-symbols-outlined text-4xl text-primary">terminal</span>
+      <div>
+        <h4 class="font-body-lg font-bold text-primary">FPB CLI Tool</h4>
+        <p class="font-body-md text-text-muted">Herramienta de línea de comandos para automatizar el scaffolding de proyectos en Node.js.</p>
+      </div>
+    </div>
+    <div class="mt-6 md:mt-0 flex gap-4">
+      <span class="tech-badge px-4 py-2 bg-surface-badge border border-surface-border font-label-mono text-caption text-primary">TypeScript</span>
+      <span class="tech-badge px-4 py-2 bg-surface-badge border border-surface-border font-label-mono text-caption text-primary">NPM Package</span>
+    </div>
+  </div>
+</section>
